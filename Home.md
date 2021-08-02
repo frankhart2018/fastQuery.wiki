@@ -42,7 +42,7 @@ Redirects to another page after alert is exited. Pass the endpoint url and data 
 <br><br>
 [Back End](https://github.com/frankhart2018/fastQuery/blob/ffd536454f68e571f7c8c73f5fab6993680b9036/examples/login/app.py#L26)
 
-# 4. Sweet Alert AJAX Post
+## 4. Sweet Alert AJAX Post
 
 ```js
 function swal_ajax_post(url, data) { ... }
