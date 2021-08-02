@@ -1,9 +1,15 @@
 # Documentation
 
-### 1. Simple AJAX Post
+## 1. Simple AJAX Post
 
 ```js
 function simple_ajax_post(url, data) { ... }
 ```
 
 Pass the endpoint url and data object. And from your backend return json with a status field.
+
+### Example
+
+**Front End**
+
+[Front End](https://github.com/frankhart2018/fastQuery/blob/ffd536454f68e571f7c8c73f5fab6993680b9036/examples/login/static/js/main.js#L3)
