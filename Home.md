@@ -17,7 +17,7 @@ Pass the endpoint url and data object. And from your backend return json with a 
 ## 1. Simple AJAX Post with Reload
 
 ```js
-function simple_ajax_post(url, data) { ... }
+function simple_ajax_post_reload(url, data) { ... }
 ```
 
 Reloads the page after alert is exited. Pass the endpoint url and data object. And from your backend return json with a status field.
