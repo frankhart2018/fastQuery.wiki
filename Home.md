@@ -28,10 +28,10 @@ Reloads the page after alert is exited. Pass the endpoint url and data object. A
 <br><br>
 [Back End](https://github.com/frankhart2018/fastQuery/blob/ffd536454f68e571f7c8c73f5fab6993680b9036/examples/login/app.py#L20)
 
-## 3. Simple AJAX Post with Reload
+## 3. Simple AJAX Post with Redirect
 
 ```js
-function simple_ajax_post_reload(url, data) { ... }
+function simple_ajax_post_redirect(url, data) { ... }
 ```
 
 Redirects to another page after alert is exited. Pass the endpoint url and data object. And from your backend return json with status and url (which the page will be redirected to) fields.
