@@ -11,4 +11,5 @@ Pass the endpoint url and data object. And from your backend return json with a 
 ### Example
 
 [Front End](https://github.com/frankhart2018/fastQuery/blob/ffd536454f68e571f7c8c73f5fab6993680b9036/examples/login/static/js/main.js#L3)
+<br><br>
 [Back End](https://github.com/frankhart2018/fastQuery/blob/ffd536454f68e571f7c8c73f5fab6993680b9036/examples/login/app.py#L20)
